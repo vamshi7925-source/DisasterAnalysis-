@@ -111,7 +111,7 @@ def index():
 
 @app.route("/map")
 def serve_static_map():
-    return send_from_directory(os.getcwd(),"disasters_map.htdeml")
+    return send_from_directory(os.getcwd(),"disasters_map.html")
 
 @app.route("/time")
 def serve_time_map():
